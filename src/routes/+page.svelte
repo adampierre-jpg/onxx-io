@@ -41,19 +41,15 @@
 					/>
 				</figure>
 				<p>
-					Strong parents raise strong families—and that starts with training that fits your real
-					life, not some idealized version of it.
-				</p>
-				<p>Whether you're flying solo or a duo, this is for parents 35+ who need to stay strong.</p>
-				<p>
-					You're 35+ and want to stay strong, mobile, and capable for the long haul. You're a parent
-					who wants to keep up with your kids—not just now, but for the next 20 years. You're tired
-					of nagging aches, stiff joints, and feeling like your body is turning against you.
+					Kettlebell and strength coaching for moms & dads 35+ (solo or couples). Build durable
+					strength that fits real life—from home, no gym required.
 				</p>
 			</div>
 			<div class="cta-row">
-				<a class="button-primary" href={resolve('/parent-ready-assessment')}>Start Your Assessment</a>
-				<a class="button-secondary" href={resolve('/coaching')}>View Programs</a>
+				<a class="button-primary" href={resolve('/parent-ready-assessment')}
+					>Take the Parent Ready Assessment</a
+				>
+				<a class="button-secondary" href={resolve('/contact')}>Book a Free 30-Min Call</a>
 			</div>
 			<ul class="proof-strip" aria-label="Training details">
 				<li>Train from home</li>
@@ -67,7 +63,7 @@
 		<div class="page-wrap">
 			<div class="section-heading">
 				<p class="section-kicker">Reviews</p>
-				<h2>What Do Parents Say About ONXX Coaching</h2>
+				<h2>What Parents Say About ONXX Coaching</h2>
 			</div>
 			<div
 				class="senja-embed"
@@ -83,50 +79,21 @@
 		<div class="page-wrap split-layout">
 			<div>
 				<p class="section-kicker">The Problem</p>
-				<h2>You Know Something Has To Change.</h2>
+				<h2>You Know Something Has to Change.</h2>
 			</div>
 			<div class="copy-stack">
-				<p>It's not that you don't care.</p>
 				<p>
-					It's that you're still training—or not training—like nothing has changed. You're either
-					doing nothing and feeling like crap, or grinding yourself into the ground with workouts
-					built for people half your age. Or for the version of you from 15 years ago.
+					You're either doing nothing and feeling like crap, or grinding through workouts built for
+					people half your age.
 				</p>
 				<p>
-					You need something different. Something that builds you up instead of breaking you down.
-					Something that makes you stronger for the life you're actually living.
+					You don't need Instagram PRs—you need practical, durable strength that builds you up
+					instead of breaking you down. Carrying your kid for the last 8 blocks. Loading the car
+					without tweaking your back. Staying off the injury list for the next 20 years.
 				</p>
 				<p>
-					Strength training isn't about chasing Instagram PRs or trying to look like a fitness
-					model.
+					Short, focused sessions that respect your time, your joints, and your responsibilities.
 				</p>
-				<p>
-					It's about building practical, durable strength that makes everything in your life easier.
-					Carrying your kid for the last 8 blocks. Loading up the car without tweaking your back.
-					Helping a friend move and staying off the injury list. Feeling confident in your own skin
-					again.
-				</p>
-				<p>
-					This is training that respects your time, your responsibilities, and your body. Short,
-					focused sessions. A coach who understands you're not trying to be a pro athlete—you're
-					trying to be a capable, reliable parent for the people who count on you.
-				</p>
-			</div>
-		</div>
-	</section>
-
-	<section class="assessment-band">
-		<div class="page-wrap assessment-grid">
-			<div>
-				<p class="section-kicker">Start Here</p>
-				<h2>Find Out Where You Stand</h2>
-			</div>
-			<div class="assessment-copy">
-				<p>
-					Start with a movement screen to see how you move, where you're strong, and what needs
-					work. No guessing.
-				</p>
-				<a class="button-primary" href={resolve('/parent-ready-assessment')}>Start Your Assessment</a>
 			</div>
 		</div>
 	</section>
@@ -135,66 +102,49 @@
 		<div class="page-wrap">
 			<div class="section-heading">
 				<p class="section-kicker">The Process</p>
-				<h2>Build Strength That Lasts—Without Sacrificing Your Life.</h2>
+				<h2>How It Works</h2>
 			</div>
 			<div class="step-grid">
 				<article class="step-panel">
 					<span>01</span>
-					<h3>Step 1. Assess.</h3>
+					<h3>Step 01: Assess.</h3>
 					<p>
-						Start with a movement screen to see how you move, where you're strong, and what needs
-						work. No guessing.
+						Take the free Parent Ready Assessment to see how you move, where you're strong, and
+						what needs work. No guessing.
 					</p>
 				</article>
 				<article class="step-panel">
 					<span>02</span>
-					<h3>Step 2. Build.</h3>
+					<h3>Step 02: Build.</h3>
 					<p>
-						Get a kettlebell-focused plan designed around your schedule, your equipment, and your
-						goals. Not someone else's. Delivered and tracked right in the ONXX app.
+						Get a kettlebell-focused plan built around your schedule, equipment, and goals.
 					</p>
 				</article>
 				<article class="step-panel">
 					<span>03</span>
-					<h3>Step 3. Coach.</h3>
+					<h3>Step 03: Coach.</h3>
 					<p>
-						Weekly Coaching sessions, video feedback, and smart adjustments so you keep making
-						progress even when life gets busy.
+						Weekly coaching, video feedback, and smart adjustments so you keep progressing when
+						life gets busy.
 					</p>
 				</article>
 			</div>
-		</div>
-	</section>
-
-	<section class="section-block section-fit">
-		<div class="page-wrap split-layout">
-			<div>
-				<p class="section-kicker">This Is For You If</p>
-				<h2>You want useful strength without handing your life over to the gym.</h2>
-			</div>
-			<ul class="fit-list">
-				<li>You're 35+ and want to stay strong, mobile, and capable for the long haul.</li>
-				<li>You want to keep up with your kids—not just now, but for the next 20 years.</li>
-				<li>
-					You're tired of nagging aches, stiff joints, and feeling like your body is turning against
-					you.
-				</li>
-				<li>
-					You want training that respects your intelligence, your schedule, and your
-					responsibilities.
-				</li>
-				<li>You want a plan that fits real life, not fantasy life.</li>
-			</ul>
 		</div>
 	</section>
 
 	<section class="final-cta">
 		<div class="page-wrap final-cta-inner">
 			<p class="section-kicker">Ready To Build?</p>
-			<h2>Build Strength That Actually Serves Your Life.</h2>
+			<h2>Ready to Build Strength That Fits Your Life?</h2>
+			<p>
+				Start with the free Parent Ready Assessment, or book a 30-minute call to talk through your
+				goals.
+			</p>
 			<div class="cta-row">
-				<a class="button-primary" href={resolve('/parent-ready-assessment')}>Start Your Assessment</a>
-				<a class="button-secondary" href={resolve('/contact')}>Schedule A Call</a>
+				<a class="button-primary" href={resolve('/parent-ready-assessment')}
+					>Take the Parent Ready Assessment</a
+				>
+				<a class="button-secondary" href={resolve('/contact')}>Book a Free 30-Min Call</a>
 			</div>
 		</div>
 	</section>
